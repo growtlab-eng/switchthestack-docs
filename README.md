@@ -22,6 +22,6 @@ Astro · Supabase · Tailwind · programmatic SEO (one record → 3–5 indexed 
 ## Links
 
 - 🌐 **Live site:** [switchthestack.com](https://switchthestack.com)
-- 📇 **More projects:** [Portfolio](https://github.com/growtlab-eng/my-portfolio)
+- 📇 **More projects:** [Portfolio](https://github.com/growtlab-eng/Anuurag-Singh-Portfolio)
 
 > Source code is private. This repository documents the product.
